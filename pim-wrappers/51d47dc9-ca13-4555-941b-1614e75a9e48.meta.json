@@ -1,0 +1,17 @@
+{
+  "iri": "84ce16ac-3672-40df-ba31-8def9fb7fef9",
+  "projectIri": "51d47dc9-ca13-4555-941b-1614e75a9e48",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://datagov-cz.github.io/cache-slovniku/rdfs.ttl",
+    "label": {
+      "en": "rdfs"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
